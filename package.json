@@ -1,0 +1,21 @@
+{
+  "name": "sweetlog",
+  "version": "1.0.0",
+  "description": "Sistema de controle de estoque, lotes, vendas e saldo diário. O projeto é dividido em duas partes independentes que se comunicam por HTTP:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vini-Assuncao/SweetLog.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vini-Assuncao/SweetLog/issues"
+  },
+  "homepage": "https://github.com/Vini-Assuncao/SweetLog#readme"
+}
